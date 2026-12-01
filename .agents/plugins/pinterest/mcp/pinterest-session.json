@@ -9,7 +9,9 @@
   "website_url": "http://www.empurraodigital.com.br",
   "production_scopes": [
     "boards:read",
+    "boards:write",
     "pins:read",
+    "pins:write",
     "user_accounts:read"
   ],
   "sandbox_scopes": [
@@ -19,12 +21,12 @@
     "pins:write",
     "user_accounts:read"
   ],
-  "production_expires_at": "2026-12-02T07:00:49.000Z",
+  "production_expires_at": "2026-12-31T13:59:30.454Z",
   "sandbox_expires_at": "2026-12-31T12:34:56.731Z",
-  "refresh_expires_at": null,
-  "authorized_at": "2026-12-01T12:34:57.186Z",
-  "enc": "j4lnq2O3z7h+jB/ly8NEFiYZCjXqyiHulUgXztcT2l81yXL5+6MXWpaRopYr4bQ37jIhSJXXUzqbtQ6Dgsp8Gjxzp9+6tJM/q+ZSoIDM9zTX/b0WhzXM96X9g5urpy8AhV+w5gwo7IbF11nOcltSADxoyPFS8oQZwt4CCoFZmo8wh0M5tbCozW7mILADnwlu9tlYQhfdHydwUuKN/oJnb7obGJT6w8r02/271vVUJhxZ/vmlp66gl8yFNtqTotPmZbBDMLJtEDNtD/pPFtstxaoJ0sJW1zVWIvCl97gzf4dutXnNmvtKzJuvBlOxZwwb/1hjj+AWz6yLIaQGwRzoW5u3Ki5dnACkX274+IZ3AY1VoszoOBCD0gq8y+xU4Rxq96Yqe2+XsbcKKnNbR0L/t9lYiDGD+Hi50gNnSbP6kHBHd0Rk0/cRbpl5BTOpDMMEULb8AjP067mNuHG+ZKQueCLPzMrqNLtrZJraHnf1V8ZfGhjS5ldJcbQzqm5EFhW3Zn343cEzSWEloa5ksku9Yy91LyceelS1+UUURNeuK8NDz6sXUaCUD3UN7eByqXB8XIMtB6Zb6wis6m4huQxHtDVvBKOhf693TeLXMRMjerdxw/Nf",
-  "iv": "yrrkwUmNDhVKl0fO",
-  "tag": "VphlBGf8CC8N9zhj8XNHrg==",
-  "key_b64": "zjOJJ7/NrsCmJYqhRPH/wnrAG1pFQc4xCNcpP3lGg6g="
+  "refresh_expires_at": "2027-01-30T13:59:30.455Z",
+  "authorized_at": "2026-12-01T13:59:30.691Z",
+  "enc": "t5rnunA4rxXPFUiZbC1Zgs0r2ZSOanXLNvu8JTC15UXtx1grlwo7Z/849oBQL24udx5y/1+99mpsvd2rVU7mpZAVlFjKkahl+I/GhzsNpcxwQOwTGFS1j7DHLm2PQLYktQtdhtJfwF5v9oetiZAEOzte0Jk2nNc9OJU+jBEBa3i28AjW77g7X2LIk8yoKtqETvxHlpGHQoITeGFArIahqWMEY73k6EDt5G12SSbCCnClDnJwT3vnpn+dBRmK939enikKRlHGrCZnPGOWVdj4HrR9/afEfr6wffX5vMOorq3/M7205hC0nobDv6HmUZZrjOgzhkSCaKjhadTyRi5MKVEvcfgrvqPty0Cyp5iugJvGjWBLzf7pwTSrfgCQStKaj5wEG4CmP+XlSKp5foiipsFetJWjJfCg3jIuj2eTLNHD7YvbcIfKQaxNHjYkhlGQwalUHZkz9SBpd//SMK6VJSfGikmP2guX+ntzY3ZhLMMht3Yky4hR6UxlL1xO2xuz5gG1d4/eZsja9E6DODyK0RCinDRvf/c4ilYyfjPcAiV89wf0+S59sVHc7MgzKU3y4LEWWaemEVs1NvxwHi+PfUjUUl0dwmtJo4+z2waw58obuIAPOtfhi/0qQhfCFGVZl9posuokCRNr//Lun+1fjlhJOQQ8aFDl24oBoProZgcisAIYt9DRw4uMJAfbTIXcqPaedx83c0v/tcWJIvPyrNYzpvK0PzXJd/9EyZsweyHhnhBqhiMRXISQqTlrB7JUGtVnKQjZcWw9f4xibPQOgvNGIxGKMRiZzZxilIwO8fVz2TokqcUz+PFahv6fNKS4F4OwIfE2/EYzZ7Gvo03A1unH8CjpqohbqsXzvkV1wI9aRU+hXdglTcftkKh6gGYFTL5hKeqfIvv7+mkljXyeBwj6uNIpjyK3ZNzoZGagZoGET6JVPBf/ScrU5dzRA4Zr9ff0YffXfy9XM3anfdkkvFqZlOvS8tiVUCJbULmEoPjKWEnJi7SzTdhmOQ0dvzls/C2FHD8iGV8fc3colqujOqJuhpl5nanpTmxy4d5t+uwZA7hHc1fA0oH64ykYvpZRi/bJDzQ6EJciTRV9mr/uLx1DqG2NW7I3IgUZjUwhXc2PYeO+ljoZ4+6WWHUeiNrlyym1vTvpfnvLMS1GSqBb0O5ZU1d4l0H8IybnMoKrf1T5P7Zx332frINFIw/8YrxWCczf5MVDboiXH1SZgxj4ksrhHIxN+Qo4ymhLmy6rIS0Z4BT/tkXNO5zgean3yOqoX0gfAztxEiVpD3yxIdugVuSL6iFKOGC9xZW8Z5TmsvoB60Qt88uThPU3a+4ZLV8=",
+  "iv": "nmirEGaFUESwFJ6U",
+  "tag": "v20RyhWeE9+b8sNMss/lmQ==",
+  "key_b64": "KMT69gJ+X6AF8IDF8Ro9CLMvsEoUMchTX/+Yc8GIBOA="
 }
