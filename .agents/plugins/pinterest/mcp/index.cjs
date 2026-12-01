@@ -21,7 +21,7 @@ const DEFAULTS = {
   app_name: "Empurrão Digital",
   api_version: "v5",
   default_env: "production",
-  redirect_uri: "http://127.0.0.1:8790/callback",
+  redirect_uri: "http://localhost:8790/callback",
   default_scopes: [
     "boards:read",
     "boards:write",
@@ -379,7 +379,7 @@ async function runOAuthSetup({ appId, appSecret, scopes, port = 8790, sessionOut
     );
   }
   const cfg = loadConfig();
-  const redirectUri = `http://127.0.0.1:${port}/callback`;
+  const redirectUri = `http://localhost:${port}/callback`;
   const scopeList = Array.isArray(scopes) && scopes.length ? scopes : cfg.default_scopes || DEFAULTS.default_scopes;
   const state = crypto.randomBytes(16).toString("hex");
 
@@ -406,7 +406,7 @@ async function runOAuthSetup({ appId, appSecret, scopes, port = 8790, sessionOut
 
     server.on("request", (req, res) => {
       try {
-        const u = new URL(req.url || "/", `http://127.0.0.1:${port}`);
+        const u = new URL(req.url || "/", `http://localhost:${port}`);
         if (u.pathname !== "/callback") {
           res.writeHead(404);
           res.end("Not found");
@@ -440,7 +440,7 @@ async function runOAuthSetup({ appId, appSecret, scopes, port = 8790, sessionOut
         reject(e);
       }
     });
-    server.listen(port, "127.0.0.1");
+    server.listen(port);
   });
 
   const basic = Buffer.from(`${appId}:${appSecret}`).toString("base64");

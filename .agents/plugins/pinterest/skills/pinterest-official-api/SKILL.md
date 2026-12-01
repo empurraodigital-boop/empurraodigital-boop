@@ -26,4 +26,4 @@ Official integration for Pinterest API v5 (`https://api.pinterest.com/v5` + `htt
 
 ## Access Tier Notes
 - **Acesso trial pendente**: Sandbox API (`api-sandbox.pinterest.com/v5`) returns `code: 3` until Pinterest activates Trial Access. Meanwhile, **Produção limitada** tokens (`boards:read`, `pins:read`, `user_accounts:read`) can read live production data (`api.pinterest.com/v5`).
-- **Trial / Standard Access**: Unlocks **App Secret**, full OAuth 2.0 (`http://127.0.0.1:8790/callback`), and public write endpoints (`boards:write`, `pins:write`).
+- **Trial / Standard Access**: Unlocks **App Secret**, full OAuth 2.0 (`http://localhost:8790/callback`), and public write endpoints (`boards:write`, `pins:write`).

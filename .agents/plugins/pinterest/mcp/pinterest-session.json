@@ -3,10 +3,10 @@
   "app_name": "Empurrão Digital",
   "api_version": "v5",
   "default_env": "production",
-  "redirect_uri": "http://127.0.0.1:8790/callback",
-  "username": "",
-  "account_type": "",
-  "website_url": "",
+  "redirect_uri": "http://localhost:8790/callback",
+  "username": "empurraodigital",
+  "account_type": "BUSINESS",
+  "website_url": "http://www.empurraodigital.com.br",
   "production_scopes": [
     "boards:read",
     "pins:read",
@@ -20,11 +20,11 @@
     "user_accounts:read"
   ],
   "production_expires_at": "2026-12-02T07:00:49.000Z",
-  "sandbox_expires_at": "2026-12-31T06:55:45.000Z",
+  "sandbox_expires_at": "2026-12-31T12:34:56.731Z",
   "refresh_expires_at": null,
-  "authorized_at": "2026-12-01T07:03:59.839Z",
-  "enc": "40JLe1exbM/CrbbrOSA/uYHG14y7bRoGeD3eS84CzsUiGKJMyBjdgJvPCIUJdW1KyrI0haXKbgHFPs+2CqZm2Ey+iSKnAiCHxJoUYA8DSPcQFTvxfZSz528Ge4iRt+OwM2ZIrZ7SgpHPwPt/LZlx5sS4KFaVxoBs9EGQ+dAvPOuuOo/sth7tpJoyT3ZoZ4RumXgw2Q0ya7yGB4D+zq6W+yqmmca6d0owYT+hcHH1i5u0lnDZrmBQN/dzLVTxfNWgted0I/WFkFlxiKq6ed7txXF/89tAYh+7A4vGYRKCwLEWkCbTGFC4au2ZXCzZeOacH5HEqSDO9jC4Ao44UUmyZaIg/VEPvLMu0b1ZChUs1N24lqjE2tGcNzSdsFGw1e5LF/3gvTLWEjoUUN4n5K/BlYe4BBx5C7pkvLunwtoZZ5aw85HVr4hPKVb7BpB8grftixs3KlhG2MGBgrl+2Z37/XP7gTefpwx9TlZbkfoYRkw+cUTuWOIKCFqZXnbqeLmXp1tEZ4APe1ZtMmvybKwRpk79XDhKpslmHNfnMQ/AvohymCmkN/Aki2gjI8s=",
-  "iv": "/CUOEZwEC+srwzDi",
-  "tag": "gib9CNXiGK/brgTcJMbhOw==",
-  "key_b64": "+aA5z78oa47lNn/fPIaufpnitksvIp6PKW4dJwMhR6U="
+  "authorized_at": "2026-12-01T12:34:57.186Z",
+  "enc": "j4lnq2O3z7h+jB/ly8NEFiYZCjXqyiHulUgXztcT2l81yXL5+6MXWpaRopYr4bQ37jIhSJXXUzqbtQ6Dgsp8Gjxzp9+6tJM/q+ZSoIDM9zTX/b0WhzXM96X9g5urpy8AhV+w5gwo7IbF11nOcltSADxoyPFS8oQZwt4CCoFZmo8wh0M5tbCozW7mILADnwlu9tlYQhfdHydwUuKN/oJnb7obGJT6w8r02/271vVUJhxZ/vmlp66gl8yFNtqTotPmZbBDMLJtEDNtD/pPFtstxaoJ0sJW1zVWIvCl97gzf4dutXnNmvtKzJuvBlOxZwwb/1hjj+AWz6yLIaQGwRzoW5u3Ki5dnACkX274+IZ3AY1VoszoOBCD0gq8y+xU4Rxq96Yqe2+XsbcKKnNbR0L/t9lYiDGD+Hi50gNnSbP6kHBHd0Rk0/cRbpl5BTOpDMMEULb8AjP067mNuHG+ZKQueCLPzMrqNLtrZJraHnf1V8ZfGhjS5ldJcbQzqm5EFhW3Zn343cEzSWEloa5ksku9Yy91LyceelS1+UUURNeuK8NDz6sXUaCUD3UN7eByqXB8XIMtB6Zb6wis6m4huQxHtDVvBKOhf693TeLXMRMjerdxw/Nf",
+  "iv": "yrrkwUmNDhVKl0fO",
+  "tag": "VphlBGf8CC8N9zhj8XNHrg==",
+  "key_b64": "zjOJJ7/NrsCmJYqhRPH/wnrAG1pFQc4xCNcpP3lGg6g="
 }

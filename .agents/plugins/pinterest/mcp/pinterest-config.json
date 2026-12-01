@@ -3,7 +3,7 @@
   "app_name": "Empurrão Digital",
   "api_version": "v5",
   "default_env": "production",
-  "redirect_uri": "http://127.0.0.1:8790/callback",
+  "redirect_uri": "http://localhost:8790/callback",
   "default_scopes": [
     "boards:read",
     "boards:write",
