@@ -1,0 +1,9 @@
+{
+  "issuer": "https://ubersuggest-mcp.neilpatelapi.com/",
+  "mcp_endpoint": "https://ubersuggest-mcp.neilpatelapi.com/mcp",
+  "token_endpoint": "https://ubersuggest-mcp.neilpatelapi.com/token",
+  "client_id": "ubersuggest-mcp",
+  "access_token": "ubs_oauth2_Rr0qzndgMccsAhW9Kgh2OYp4wEFo0vurkMrsnl0t9G",
+  "refresh_token": "ubs_oauth2_BSasUgT5NxY3Fjq4R817XOsc0dXh3M8FdQecpMRe8eDSK29T",
+  "expires_at": 1796299202691
+}
