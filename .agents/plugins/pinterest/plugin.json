@@ -1,0 +1,10 @@
+{
+  "name": "pinterest",
+  "displayName": "Pinterest Official REST API v5",
+  "version": "1.0.0",
+  "description": "Official Pinterest REST API v5 MCP Server & Cross-Platform Cloud CLI (22 tools: pins, carousels, videos, boards, board sections, search, and account/pin analytics for App 1647393).",
+  "author": {
+    "name": "Empurrão Digital"
+  },
+  "homepage": "https://developers.pinterest.com/"
+}

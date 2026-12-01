@@ -1,0 +1,15 @@
+{
+  "app_id": "1647393",
+  "app_name": "Empurrão Digital",
+  "api_version": "v5",
+  "default_env": "production",
+  "redirect_uri": "http://127.0.0.1:8790/callback",
+  "default_scopes": [
+    "boards:read",
+    "boards:write",
+    "pins:read",
+    "pins:write",
+    "user_accounts:read"
+  ],
+  "notes": "Configuração não secreta da API Oficial do Pinterest v5. Use 'node scripts/pinterest_cli.cjs save-token --token <TOKEN>' ou 'auth-setup --app-id 1647393 --app-secret <SECRET>' para gravar pinterest-session.json criptografada."
+}
