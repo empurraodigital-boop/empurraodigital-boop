@@ -3,7 +3,7 @@
   "mcp_endpoint": "https://ubersuggest-mcp.neilpatelapi.com/mcp",
   "token_endpoint": "https://ubersuggest-mcp.neilpatelapi.com/token",
   "client_id": "ubersuggest-mcp",
-  "access_token": "ubs_oauth2_xCGHiV3l2bKfgQQ2O2Qv8BIUHXmvQNt0zSPEdITbOS",
-  "refresh_token": "ubs_oauth2_YZ7Ggy6hgMKw2egWLoRWQ2oeapjfPqrxajQnFHoHO5NDEy6b",
-  "expires_at": 1796731202807
+  "access_token": "ubs_oauth2_xOyzL4trBIsxHgrz2Tjy5hpNr4pGpQIJkCefbPyevu",
+  "refresh_token": "ubs_oauth2_eV68E8osQN83qZ3IhrvAyndWn8XnCfQqwiMymKfiGTisZWEe",
+  "expires_at": 1796817602960
 }
